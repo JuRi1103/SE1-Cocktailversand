@@ -98,29 +98,34 @@ erklärt, warum bestimmte Entscheidungen getroffen wurden.
 |===
 | Stakeholder | Rolle / Interesse | Erwartungen an das Produkt | Einfluss
 
-| Bars
+| Barbetreiber
 | Wollen Cocktails außerhalb ihrer eigenen Standorte verkaufen
-| Auslastungsberichte, JuSchG, DSGVO-Konformität
+| Auslastungsberichte, Rechtskonform
 | Hoch
 
-| Veranstalter
+| Privatkunden
+| Wollen Cocktails trinken ohne großen Aufwand
+| Bewertungssystem
+| Hoch
+
+| Portalbetreiber
+| 
+| Rechtskonform 
+| Hoch
+
+| Gewerbliche Kunden
 | Wollen Cocktails anbieten ohne diese zu mixen
-| Einfache Bedienung, Sichtbarkeit ihrer Buchungen
+| Rechtskonform
 | Mittel
 
-| Privatpersonen
-| Wollen Cocktails trinken ohne großen Aufwand
-| Bewertungssystem, Allergenkennzeichnung 
-| Mittel
+| Mitarbeiter
+| Erstellen der Cocktails
+|  
+| Hoch
 
-| Privatpersonen
-| Wollen Cocktails trinken ohne großen Aufwand
-| Bewertungssystem, Allergenkennzeichnung 
-| Mittel
-
-| Privatpersonen
-| Wollen Cocktails trinken ohne großen Aufwand
-| Bewertungssystem, Allergenkennzeichnung 
+| Konkurrenz
+| definiert eine Erwartungshaltung 
+|  
 | Mittel
 |===
 
