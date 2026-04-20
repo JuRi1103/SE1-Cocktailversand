@@ -19,27 +19,22 @@ _Warum wird dieses Produkt gebaut? Welches Problem existiert heute, und warum is
 Dieser Abschnitt beschreibt den Ausgangszustand und den Handlungsbedarf — ohne bereits eine
 Lösung zu nennen. 3–5 Sätze genügen._
 
-[Hier die Ausgangssituation und den Handlungsbedarf beschreiben. Beispiel:
-„Studierende an der Hochschule haben heute keinen zentralen Überblick über verfügbare
-Lernräume. Die Suche nach freien Plätzen kostet täglich wertvolle Zeit und führt zu Frust.
-Eine einfache, mobil nutzbare Lösung fehlt bisher."]
+Cocktails werden leider nur vor Ort in den jeweiligen Bar angeboten. Viele Bars wollen keinen eigenen Online-Shop betreiben, da dieses einen hohen Aufwand mit sich bringen. Jedoch ist die Nachfrage nach Cocktails für private Partys groß. 
 
 == Produktvision
 
-_Die Produktvision beschreibt in einem oder wenigen Sätzen den angestrebten Zielzustand.
-Sie ist inspirierend, prägnant und stabil — sie sollte sich über die gesamte Projektlaufzeit
-nicht wesentlich verändern._
+Überall jederzeit einen Cocktail trinken.
 
 === Visions-Statement
 
 ____
-Für [Zielgruppe],
-die [Problem oder Bedarf],
-ist [Produktname]
-ein [Produktkategorie],
-das [zentraler Nutzen].
-Im Gegensatz zu [Alternative]
-bietet unser Produkt [entscheidender Unterschied].
+Für Bars, Privatpersonen und Veranstalter,
+die Cocktails verkaufen oder erwerben wollen,
+ist Cocktail@Home
+ein Online-Shop,
+dass das Erwerben von Cocktails ermöglicht.
+Im Gegensatz zu Bar eigenen Online-Shops
+bietet unser Produkt einen allgemeinen Online-Shop für Cocktails an.
 ____
 
 //Beispiel: Für Studierende der HTWD, die zu wenig Zeit in der Mittagspause zum Essen haben, ist Flying Burger ein Lieferdienst für Burger, der per Drohne liefert. Anders als landgestützte Lieferdienste kann unser Produkt durchs Fenster direkt in den Hörsaal liefern.
@@ -103,25 +98,30 @@ erklärt, warum bestimmte Entscheidungen getroffen wurden.
 |===
 | Stakeholder | Rolle / Interesse | Erwartungen an das Produkt | Einfluss
 
-| [z. B. Hochschulverwaltung]
-| [Betreiber der Infrastruktur; will Raumauslastung optimieren]
-| [Auslastungsberichte, DSGVO-Konformität]
+| Bars
+| Wollen Cocktails außerhalb ihrer eigenen Standorte verkaufen
+| Auslastungsberichte, JuSchG, DSGVO-Konformität
 | Hoch
 
-| [z. B. Studierende]
-| [Hauptnutzer:innen; wollen schnell freie Plätze finden]
-| [Einfache Bedienung, mobiler Zugang]
+| Veranstalter
+| Wollen Cocktails anbieten ohne diese zu mixen
+| Einfache Bedienung, Sichtbarkeit ihrer Buchungen
 | Mittel
 
-| [z. B. Lehrende]
-| [Nutzen Räume für Lehrveranstaltungen; wollen Konflikte vermeiden]
-| [Sichtbarkeit ihrer Buchungen]
+| Privatpersonen
+| Wollen Cocktails trinken ohne großen Aufwand
+| Bewertungssystem, Allergenkennzeichnung 
 | Mittel
 
-| [Weiterer Stakeholder]
-| [Beschreibung]
-| [Erwartungen]
-| [Hoch / Mittel / Niedrig]
+| Privatpersonen
+| Wollen Cocktails trinken ohne großen Aufwand
+| Bewertungssystem, Allergenkennzeichnung 
+| Mittel
+
+| Privatpersonen
+| Wollen Cocktails trinken ohne großen Aufwand
+| Bewertungssystem, Allergenkennzeichnung 
+| Mittel
 |===
 
 == Hauptfunktionen
